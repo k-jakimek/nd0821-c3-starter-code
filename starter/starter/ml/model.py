@@ -2,10 +2,14 @@ from sklearn.metrics import fbeta_score, precision_score, recall_score
 from sklearn.ensemble import RandomForestClassifier
 import joblib
 import pandas as pd
-from ml import data
+from . import data
 
 DATA_PATH = "./starter/data/census.csv"
 MODEL_DUMP_PATH = "./starter/model/dump"
+CAT_FEATURES = [
+    "workclass", "education", "marital-status", "occupation",
+    "relationship", "race", "sex", "native-country",
+]
 
 
 def train_model(X_train, y_train):
@@ -22,7 +26,7 @@ def train_model(X_train, y_train):
     model : RandomForestClassifier
         Trained machine learning model.
     """
-    model = RandomForestClassifier()
+    model = RandomForestClassifier(random_state=42)
     model.fit(X_train, y_train)
     return model
 
@@ -91,19 +95,16 @@ def process_test_train_data(train, test, categorical_features):
     return x_train, x_test, y_train, y_test, encoder, lb
 
 
-def save_model(model):
-    """ Saves model in selected location.
-    Inputs
-    ------
-    model : RandomForestClassifier
-        Trained machine learning model.
-    filePath : string
-        Output file location
-    Returns
-    -------
-    None
-    """
-    joblib.dump(model, MODEL_DUMP_PATH)
+def save_model(model, encoder, lb):
+    """Save the classifier and fitted preprocessing objects together."""
+    joblib.dump({"model": model, "encoder": encoder, "lb": lb},
+                MODEL_DUMP_PATH, compress=3)
+
+
+def load_model():
+    """Load the classifier, encoder, and label binarizer."""
+    artifacts = joblib.load(MODEL_DUMP_PATH)
+    return artifacts["model"], artifacts["encoder"], artifacts["lb"]
 
 
 def import_data():
@@ -118,7 +119,7 @@ def import_data():
     -------
     data - data frame object after strip strip column names
     """
-    data = pd.read_csv(DATA_PATH)
+    data = pd.read_csv(DATA_PATH, skipinitialspace=True)
     data.columns = [col.strip() for col in data.columns]
     return data
 
@@ -152,6 +153,6 @@ def evaluate_slices(train_model, df, encoder, lb, categorical_features):
             predictions = inference(train_model, x_test)
             precision, recall, fbeta = compute_model_metrics(
                 y_test, predictions)
-            print(f"Feature:{feature} value:{value} precision:{precision} "
-                  + f"recall:{recall} fbeta:{fbeta}")
+            print(f"Feature:{feature} value:{value} n:{len(slice_df)} "
+                  + f"precision:{precision} recall:{recall} fbeta:{fbeta}")
         print()  # Blank line for readability

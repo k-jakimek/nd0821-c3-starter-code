@@ -1,0 +1,117 @@
+Performance on slices of categorical feature: 'workclass'
+Feature:workclass value:Self-emp-inc n:222 precision:0.7540983606557377 recall:0.7796610169491526 fbeta:0.7666666666666667
+Feature:workclass value:? n:363 precision:0.5517241379310345 recall:0.4444444444444444 fbeta:0.49230769230769234
+Feature:workclass value:Private n:4597 precision:0.7354312354312355 recall:0.6253716551040635 fbeta:0.6759507230851634
+Feature:workclass value:Local-gov n:389 precision:0.7352941176470589 recall:0.625 fbeta:0.6756756756756757
+Feature:workclass value:Self-emp-not-inc n:500 precision:0.7946428571428571 recall:0.6223776223776224 fbeta:0.6980392156862745
+Feature:workclass value:Federal-gov n:195 precision:0.7323943661971831 recall:0.6842105263157895 fbeta:0.7074829931972789
+Feature:workclass value:State-gov n:245 precision:0.6818181818181818 recall:0.6818181818181818 fbeta:0.6818181818181818
+Feature:workclass value:Never-worked n:1 precision:1.0 recall:1.0 fbeta:1.0
+Feature:workclass value:Without-pay n:1 precision:1.0 recall:1.0 fbeta:1.0
+
+Performance on slices of categorical feature: 'education'
+Feature:education value:Doctorate n:84 precision:0.8769230769230769 recall:0.9047619047619048 fbeta:0.890625
+Feature:education value:Some-college n:1475 precision:0.6636363636363637 recall:0.5214285714285715 fbeta:0.584
+Feature:education value:Bachelors n:1096 precision:0.7483443708609272 recall:0.7757437070938215 fbeta:0.7617977528089888
+Feature:education value:HS-grad n:2120 precision:0.5907172995780591 recall:0.41297935103244837 fbeta:0.4861111111111111
+Feature:education value:5th-6th n:51 precision:1.0 recall:1.0 fbeta:1.0
+Feature:education value:9th n:106 precision:1.0 recall:0.14285714285714285 fbeta:0.25
+Feature:education value:Masters n:318 precision:0.8388888888888889 recall:0.8296703296703297 fbeta:0.8342541436464088
+Feature:education value:Assoc-voc n:274 precision:0.8135593220338984 recall:0.5647058823529412 fbeta:0.6666666666666666
+Feature:education value:Prof-school n:114 precision:0.8210526315789474 recall:0.9397590361445783 fbeta:0.8764044943820225
+Feature:education value:11th n:244 precision:1.0 recall:0.2727272727272727 fbeta:0.42857142857142855
+Feature:education value:Assoc-acdm n:191 precision:0.8048780487804879 recall:0.6 fbeta:0.6875
+Feature:education value:1st-4th n:28 precision:1.0 recall:0.5 fbeta:0.6666666666666666
+Feature:education value:12th n:79 precision:0.3333333333333333 recall:0.25 fbeta:0.2857142857142857
+Feature:education value:7th-8th n:120 precision:1.0 recall:0.0 fbeta:0.0
+Feature:education value:10th n:204 precision:1.0 recall:0.13333333333333333 fbeta:0.23529411764705882
+Feature:education value:Preschool n:9 precision:1.0 recall:1.0 fbeta:1.0
+
+Performance on slices of categorical feature: 'marital-status'
+Feature:marital-status value:Never-married n:2181 precision:0.8125 recall:0.43820224719101125 fbeta:0.5693430656934306
+Feature:marital-status value:Married-civ-spouse n:2977 precision:0.7304 recall:0.6808351976137211 fbeta:0.7047472018525666
+Feature:marital-status value:Divorced n:883 precision:0.7142857142857143 recall:0.33980582524271846 fbeta:0.4605263157894737
+Feature:marital-status value:Widowed n:182 precision:1.0 recall:0.45454545454545453 fbeta:0.625
+Feature:marital-status value:Married-spouse-absent n:86 precision:1.0 recall:0.4 fbeta:0.5714285714285714
+Feature:marital-status value:Separated n:199 precision:1.0 recall:0.375 fbeta:0.5454545454545454
+Feature:marital-status value:Married-AF-spouse n:5 precision:1.0 recall:0.0 fbeta:0.0
+
+Performance on slices of categorical feature: 'occupation'
+Feature:occupation value:Prof-specialty n:818 precision:0.7819148936170213 recall:0.8166666666666667 fbeta:0.7989130434782609
+Feature:occupation value:? n:364 precision:0.5517241379310345 recall:0.4444444444444444 fbeta:0.49230769230769234
+Feature:occupation value:Exec-managerial n:808 precision:0.8048780487804879 recall:0.7595907928388747 fbeta:0.781578947368421
+Feature:occupation value:Craft-repair n:800 precision:0.6 recall:0.47282608695652173 fbeta:0.5288753799392097
+Feature:occupation value:Adm-clerical n:819 precision:0.6451612903225806 recall:0.4878048780487805 fbeta:0.5555555555555556
+Feature:occupation value:Other-service n:684 precision:0.6666666666666666 recall:0.16666666666666666 fbeta:0.26666666666666666
+Feature:occupation value:Sales n:718 precision:0.7288135593220338 recall:0.6323529411764706 fbeta:0.6771653543307087
+Feature:occupation value:Tech-support n:189 precision:0.7142857142857143 recall:0.6140350877192983 fbeta:0.660377358490566
+Feature:occupation value:Machine-op-inspct n:392 precision:0.75 recall:0.34615384615384615 fbeta:0.47368421052631576
+Feature:occupation value:Transport-moving n:322 precision:0.5641025641025641 recall:0.36065573770491804 fbeta:0.44
+Feature:occupation value:Handlers-cleaners n:252 precision:0.5 recall:0.4166666666666667 fbeta:0.45454545454545453
+Feature:occupation value:Farming-fishing n:203 precision:0.8181818181818182 recall:0.42857142857142855 fbeta:0.5625
+Feature:occupation value:Protective-serv n:121 precision:0.7419354838709677 recall:0.5476190476190477 fbeta:0.6301369863013698
+Feature:occupation value:Priv-house-serv n:20 precision:1.0 recall:1.0 fbeta:1.0
+Feature:occupation value:Armed-Forces n:3 precision:1.0 recall:1.0 fbeta:1.0
+
+Performance on slices of categorical feature: 'relationship'
+Feature:relationship value:Own-child n:1032 precision:0.5 recall:0.2 fbeta:0.2857142857142857
+Feature:relationship value:Husband n:2607 precision:0.7271897810218978 recall:0.6777210884353742 fbeta:0.7015845070422535
+Feature:relationship value:Other-relative n:190 precision:1.0 recall:0.3333333333333333 fbeta:0.5
+Feature:relationship value:Unmarried n:712 precision:0.9375 recall:0.3488372093023256 fbeta:0.5084745762711864
+Feature:relationship value:Not-in-family n:1636 precision:0.7701149425287356 recall:0.40606060606060607 fbeta:0.5317460317460317
+Feature:relationship value:Wife n:336 precision:0.756578947368421 recall:0.71875 fbeta:0.7371794871794872
+
+Performance on slices of categorical feature: 'race'
+Feature:race value:White n:5533 precision:0.7340339531123686 recall:0.6439716312056738 fbeta:0.6860596902153381
+Feature:race value:Black n:662 precision:0.8059701492537313 recall:0.5806451612903226 fbeta:0.675
+Feature:race value:Asian-Pac-Islander n:200 precision:0.6595744680851063 recall:0.5961538461538461 fbeta:0.6262626262626263
+Feature:race value:Amer-Indian-Eskimo n:73 precision:0.6666666666666666 recall:0.4444444444444444 fbeta:0.5333333333333333
+Feature:race value:Other n:45 precision:1.0 recall:0.75 fbeta:0.8571428571428571
+
+Performance on slices of categorical feature: 'sex'
+Feature:sex value:Male n:4355 precision:0.7298456260720412 recall:0.6432350718065004 fbeta:0.6838087585375653
+Feature:sex value:Female n:2158 precision:0.7680412371134021 recall:0.6081632653061224 fbeta:0.6788154897494305
+
+Performance on slices of categorical feature: 'native-country'
+Feature:native-country value:United-States n:5835 precision:0.7387459807073955 recall:0.6373092926490985 fbeta:0.684288905435592
+Feature:native-country value:Thailand n:7 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:China n:14 precision:0.75 recall:0.75 fbeta:0.75
+Feature:native-country value:Nicaragua n:11 precision:1.0 recall:0.0 fbeta:0.0
+Feature:native-country value:Mexico n:111 precision:0.5 recall:0.3333333333333333 fbeta:0.4
+Feature:native-country value:Canada n:28 precision:0.3333333333333333 recall:0.2 fbeta:0.25
+Feature:native-country value:South n:12 precision:1.0 recall:0.0 fbeta:0.0
+Feature:native-country value:? n:125 precision:0.7222222222222222 recall:0.8125 fbeta:0.7647058823529411
+Feature:native-country value:India n:18 precision:0.7 recall:1.0 fbeta:0.8235294117647058
+Feature:native-country value:Italy n:13 precision:1.0 recall:0.625 fbeta:0.7692307692307693
+Feature:native-country value:Portugal n:7 precision:1.0 recall:0.0 fbeta:0.0
+Feature:native-country value:Vietnam n:15 precision:1.0 recall:0.0 fbeta:0.0
+Feature:native-country value:Puerto-Rico n:22 precision:0.6 recall:0.75 fbeta:0.6666666666666666
+Feature:native-country value:Dominican-Republic n:12 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:El-Salvador n:21 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Germany n:28 precision:0.6666666666666666 recall:0.5714285714285714 fbeta:0.6153846153846154
+Feature:native-country value:Philippines n:41 precision:0.6666666666666666 recall:0.6666666666666666 fbeta:0.6666666666666666
+Feature:native-country value:England n:22 precision:0.75 recall:0.42857142857142855 fbeta:0.5454545454545454
+Feature:native-country value:Yugoslavia n:8 precision:1.0 recall:0.5 fbeta:0.6666666666666666
+Feature:native-country value:Poland n:12 precision:0.3333333333333333 recall:1.0 fbeta:0.5
+Feature:native-country value:Jamaica n:21 precision:0.0 recall:1.0 fbeta:0.0
+Feature:native-country value:Outlying-US(Guam-USVI-etc) n:4 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Scotland n:4 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Cambodia n:3 precision:0.5 recall:1.0 fbeta:0.6666666666666666
+Feature:native-country value:Iran n:12 precision:0.25 recall:0.3333333333333333 fbeta:0.2857142857142857
+Feature:native-country value:Columbia n:11 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Haiti n:8 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Guatemala n:21 precision:1.0 recall:0.5 fbeta:0.6666666666666666
+Feature:native-country value:Taiwan n:7 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Ecuador n:3 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Cuba n:12 precision:1.0 recall:0.75 fbeta:0.8571428571428571
+Feature:native-country value:Greece n:4 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Japan n:16 precision:0.8 recall:0.5714285714285714 fbeta:0.6666666666666666
+Feature:native-country value:France n:2 precision:0.0 recall:1.0 fbeta:0.0
+Feature:native-country value:Hungary n:2 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Honduras n:3 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Trinadad&Tobago n:4 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Peru n:7 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Hong n:3 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Ireland n:2 precision:1.0 recall:1.0 fbeta:1.0
+Feature:native-country value:Laos n:2 precision:1.0 recall:1.0 fbeta:1.0
+

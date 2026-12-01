@@ -5,7 +5,7 @@ Working in a command line environment is recommended for ease of use with git an
     * Ensure you have Python 3.13 installed
     * Create virtual environment: `python3.13 -m venv .venv`
     * Activate environment: `source .venv/bin/activate` (On Windows: `.venv\Scripts\activate`)
-    * Install dependencies: `pip install -r starter/requirements.txt`
+    * Install dependencies: `pip install -r requirements.txt`
 
 * **Option 2: Using conda**
     * Download and install conda if you don't have it already.
@@ -49,3 +49,9 @@ Working in a command line environment is recommended for ease of use with git an
     * Hint: development in Python is fast! But how fast you can iterate slows down if you rely on your CI/CD to fail before fixing an issue. I like to run flake8 locally before I commit changes.
     * Note: Install flake8 separately if needed: `pip install flake8`
 * Write a script that uses the requests module to do one POST on your live API.
+
+## Run and check
+
+From the repository root, run `python -m starter.starter.train_model` to regenerate the model bundle and `starter/slice_output.txt`.
+Serve the API with `uvicorn fast_api:app --reload`. Run `python live_post.py https://YOUR-APP.herokuapp.com` against the deployed API.
+Before each push, run `flake8 . && pytest`.

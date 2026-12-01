@@ -43,7 +43,6 @@ def process_data(X, categorical_features=[], label=None,
         Trained LabelBinarizer if training is True,
         otherwise returns the binarizer passed in.
     """
-    print(X.columns.tolist())
     if label is not None:
         y = X[label]
         X = X.drop([label], axis=1)
