@@ -1,9 +1,11 @@
-"""Send one POST: python live_post.py https://YOUR-APP.herokuapp.com."""
+"""Send a POST to the deployed API: python live_post.py [base_url]."""
 
 import argparse
 import json
 
 import requests
+
+LIVE_API_URL = "https://testapp1jakimek-7ac9980dc78a.herokuapp.com"
 
 EXAMPLE = {
     "age": 39,
@@ -25,13 +27,17 @@ EXAMPLE = {
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("base_url", help="Base URL of the deployed API")
+    parser.add_argument(
+        "base_url", nargs="?", default=LIVE_API_URL,
+        help="Base URL of the deployed API (defaults to the live Heroku app)",
+    )
     args = parser.parse_args()
     url = args.base_url.rstrip("/") + "/predict"
     response = requests.post(url, json=EXAMPLE, timeout=30)
     print(f"POST {url}")
     print(f"Status code: {response.status_code}")
     response.raise_for_status()
+    print("Inference result:")
     print(json.dumps(response.json(), indent=2))
 
 
